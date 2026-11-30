@@ -1,0 +1,16 @@
+date,episode,ex_ante_call,origin_reasoning
+1980-09,Iran-Iraq war begins,EXOGENOUS,Military conflict removes Gulf output; driven by war not by demand conditions
+1983-03,OPEC first-ever quota + reference-price cut,ENDOGENOUS,Discretionary response to rising non-OPEC supply and soft demand
+1985-12,Saudi abandons swing-producer role (netback pricing),EXOGENOUS,Strategic market-share decision to expand supply independent of the business cycle
+1986-08,OPEC restores quota discipline,ENDOGENOUS,Coordinated response to observed oversupply conditions
+1990-08,Iraq invades Kuwait (FLAGSHIP),EXOGENOUS,War removes ~4.3 mb/d; purely geopolitical origin unrelated to demand
+1993-11,OPEC holds quotas amid weak market,ENDOGENOUS,Quota maintenance responding to prevailing market conditions
+1997-11,Jakarta meeting raises quotas ~10%,EXOGENOUS,Discretionary supply increase decided before any demand signal emerged
+1998-03,OPEC + non-OPEC emergency cuts,ENDOGENOUS,Explicit reaction to collapsing demand and inventories
+1999-03,Hague coordinated cut,ENDOGENOUS,Reaction to prior price and inventory conditions
+2002-12,Venezuela PDVSA strike,EXOGENOUS,Domestic political strike removes supply; origin unrelated to oil demand
+2003-03,Iraq war,EXOGENOUS,Military conflict and supply disruption of geopolitical origin
+2008-10,OPEC large cuts during GFC,ENDOGENOUS,Direct response to global demand collapse
+2011-02,Libyan civil war supply loss,EXOGENOUS,Armed conflict removes Libyan output; geopolitical origin
+2014-11,OPEC declines to cut (market-share defense),EXOGENOUS,Strategic decision to hold output against shale; not a demand response
+2016-11,OPEC+ coordinated cut,ENDOGENOUS,Reaction to observed oversupply and low prices
